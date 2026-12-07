@@ -2,7 +2,7 @@
 
 use PHPFramework\Application;
 
-$start_framework = microtime(true);
+// $start_framework = microtime(true);
 
 if (PHP_MAJOR_VERSION < 8) {
     die('Require PHP verion >= 8');

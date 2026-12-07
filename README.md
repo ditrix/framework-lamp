@@ -1,5 +1,10 @@
 # Framework LAMP (Docker Compose)
 
+[Андрей Кудлай](https://www.youtube.com/@matroskin978/courses)
+
+[Создание собственного PHP MVC фреймворка на ООП](https://www.youtube.com/watch?v=mtDVVt9vTow&list=PLNvHH49JXUUBSHR1G7J2PAWauyb1a4aKK)
+
+
 Локальное development-окружение на базе Docker Compose:
 
 - Apache + PHP (по умолчанию 8.3)
